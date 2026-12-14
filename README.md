@@ -19,8 +19,8 @@ A collection of C programs developed for S1 MCA coursework. The examples cover f
 | 11 | Stack using a singly linked list | [11singlylinkedstack](11singlylinkedstack/) |
 | 12 | Set operations | [12set](12set/) |
 | 13 | Disjoint set | [13disjointset](13disjointset/) |
-| 14 | Breadth-first search (BFS) | [14breadthfirstsearch(BFS)](14breadthfirstsearch(BFS)/) |
-| 15 | Depth-first search (DFS) | [15depthfirstsearch(DFS)](15depthfirstsearch(DFS)/) |
+| 14 | Breadth-first search (BFS) | [14breadthfirstsearch(BFS)](<14breadthfirstsearch(BFS)/>) |
+| 15 | Depth-first search (DFS) | [15depthfirstsearch(DFS)](<15depthfirstsearch(DFS)/>) |
 | 16 | Topological sort | [16topologicalsort](16topologicalsort/) |
 | 17 | Kruskal’s algorithm | [17kruskals](17kruskals/) |
 | 18 | Prim’s algorithm | [18prims](18prims/) |
